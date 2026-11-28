@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:55:12Z",
+  "updated": "2026-11-28T18:56:59Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 997,
+      "versionCode": 998,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.9.97",
+      "version": "0.9.98",
       "releaseDate": "2026-11-28",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.97/netmovies-tv-0.9.97.apk",
-      "sha256": "90842511d2444a7da711809d6a66c91596161a5c0e66e9ab90282e1f82579032",
-      "notes": "Yükleme ekranında kısa özet ve künye; dizide bölüm özeti",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.98/netmovies-tv-0.9.98.apk",
+      "sha256": "b33ec829cdec78bd60aa3b1245f9193e1ecb4d12790d4f0a06018d754be3e6c6",
+      "notes": "Ses sekmesinde codec ve kanal düzeni (AAC 2.0, Dolby 5.1)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 997,
+      "versionCode": 998,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.9.97",
+      "version": "0.9.98",
       "releaseDate": "2026-11-28",
       "sizeBytes": 9052390,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.97/netmovies-tv-0.9.97.apk",
-      "sha256": "90842511d2444a7da711809d6a66c91596161a5c0e66e9ab90282e1f82579032",
-      "notes": "Yükleme ekranında kısa özet ve künye; dizide bölüm özeti",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.9.98/netmovies-tv-0.9.98.apk",
+      "sha256": "b33ec829cdec78bd60aa3b1245f9193e1ecb4d12790d4f0a06018d754be3e6c6",
+      "notes": "Ses sekmesinde codec ve kanal düzeni (AAC 2.0, Dolby 5.1)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
