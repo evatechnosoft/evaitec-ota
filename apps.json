@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:43:21Z",
+  "updated": "2026-11-29T20:29:13Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1002,
+      "versionCode": 1003,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.2",
+      "version": "0.10.3",
       "releaseDate": "2026-11-29",
-      "sizeBytes": 9071435,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.2/netmovies-tv-0.10.2.apk",
-      "sha256": "d6533e385afe26e46e85e63dee6aad4d3993f16a8034748c5233a730671a0ed5",
-      "notes": "Fare küçük alt panel; widget: arama çubuğu, liste sekmeleri (Devam/İzlenecek/Listem/İzlenen), poster destesi; ikonlar vektör",
+      "sizeBytes": 9071427,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.3/netmovies-tv-0.10.3.apk",
+      "sha256": "0e692f1bd3bebafed88ef6766d882be619be044eefcbb93ce92ea8629288e48b",
+      "notes": "Widget 4x4 varsayılan, ince üst çubuklar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1002,
+      "versionCode": 1003,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.2",
+      "version": "0.10.3",
       "releaseDate": "2026-11-29",
-      "sizeBytes": 9071435,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.2/netmovies-tv-0.10.2.apk",
-      "sha256": "d6533e385afe26e46e85e63dee6aad4d3993f16a8034748c5233a730671a0ed5",
-      "notes": "Fare küçük alt panel; widget: arama çubuğu, liste sekmeleri (Devam/İzlenecek/Listem/İzlenen), poster destesi; ikonlar vektör",
+      "sizeBytes": 9071427,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.3/netmovies-tv-0.10.3.apk",
+      "sha256": "0e692f1bd3bebafed88ef6766d882be619be044eefcbb93ce92ea8629288e48b",
+      "notes": "Widget 4x4 varsayılan, ince üst çubuklar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
