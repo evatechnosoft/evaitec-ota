@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:11:43Z",
+  "updated": "2026-11-29T19:43:21Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1001,
+      "versionCode": 1002,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.1",
+      "version": "0.10.2",
       "releaseDate": "2026-11-29",
-      "sizeBytes": 9068898,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.1/netmovies-tv-0.10.1.apk",
-      "sha256": "771bd6bbd8baee726c140dbb891432852b467620a1f7faeb1f8c401ce479d4a4",
-      "notes": "0.10.1: telefon uygulamasi ve widget uzerinden fare pad (FareActivity, BT fare), akici imlec, iki parmak kaydirma",
+      "sizeBytes": 9071435,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.2/netmovies-tv-0.10.2.apk",
+      "sha256": "d6533e385afe26e46e85e63dee6aad4d3993f16a8034748c5233a730671a0ed5",
+      "notes": "Fare küçük alt panel; widget: arama çubuğu, liste sekmeleri (Devam/İzlenecek/Listem/İzlenen), poster destesi; ikonlar vektör",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1001,
+      "versionCode": 1002,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.1",
+      "version": "0.10.2",
       "releaseDate": "2026-11-29",
-      "sizeBytes": 9068898,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.1/netmovies-tv-0.10.1.apk",
-      "sha256": "771bd6bbd8baee726c140dbb891432852b467620a1f7faeb1f8c401ce479d4a4",
-      "notes": "0.10.1: telefon uygulamasi ve widget uzerinden fare pad (FareActivity, BT fare), akici imlec, iki parmak kaydirma",
+      "sizeBytes": 9071435,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.2/netmovies-tv-0.10.2.apk",
+      "sha256": "d6533e385afe26e46e85e63dee6aad4d3993f16a8034748c5233a730671a0ed5",
+      "notes": "Fare küçük alt panel; widget: arama çubuğu, liste sekmeleri (Devam/İzlenecek/Listem/İzlenen), poster destesi; ikonlar vektör",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
