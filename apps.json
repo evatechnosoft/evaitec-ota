@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:02:40Z",
+  "updated": "2026-12-08T07:49:01Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1012,
+      "versionCode": 1013,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.12",
+      "version": "0.10.13",
       "releaseDate": "2026-12-08",
-      "sizeBytes": 9090653,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.12/netmovies-tv-0.10.12.apk",
-      "sha256": "0ac059f39ac2e4af65070e05785c4e41d8018a9a82ae3f1c4bd95d9b3e790296",
-      "notes": "Tampon cihaz belleğine göre, ilk oynatmada donanım codec listesi günlüğe; indirilenler rafı (0.10.12)",
+      "sizeBytes": 9107041,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.13/netmovies-tv-0.10.13.apk",
+      "sha256": "62f50ba5311f8740264d3da3902d25976e589061aee2bafb033e483298e6216e",
+      "notes": "Ortam ışığı (ambient light), derleme sürümü sabitlendi (0.10.13)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1012,
+      "versionCode": 1013,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.12",
+      "version": "0.10.13",
       "releaseDate": "2026-12-08",
-      "sizeBytes": 9090653,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.12/netmovies-tv-0.10.12.apk",
-      "sha256": "0ac059f39ac2e4af65070e05785c4e41d8018a9a82ae3f1c4bd95d9b3e790296",
-      "notes": "Tampon cihaz belleğine göre, ilk oynatmada donanım codec listesi günlüğe; indirilenler rafı (0.10.12)",
+      "sizeBytes": 9107041,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.13/netmovies-tv-0.10.13.apk",
+      "sha256": "62f50ba5311f8740264d3da3902d25976e589061aee2bafb033e483298e6216e",
+      "notes": "Ortam ışığı (ambient light), derleme sürümü sabitlendi (0.10.13)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
