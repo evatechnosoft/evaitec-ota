@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:53:17Z",
+  "updated": "2026-12-08T07:02:40Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1011,
+      "versionCode": 1012,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.11",
-      "releaseDate": "2026-12-04",
-      "sizeBytes": 9090657,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.11/netmovies-tv-0.10.11.apk",
-      "sha256": "faeaddd0e9f8809aedde018490e879b071c1d087ede58de37bf673bb4962b25f",
-      "notes": "💾 Yerel sekmesi (indirilen filmler) + film hazır bildirimi",
+      "version": "0.10.12",
+      "releaseDate": "2026-12-08",
+      "sizeBytes": 9090653,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.12/netmovies-tv-0.10.12.apk",
+      "sha256": "0ac059f39ac2e4af65070e05785c4e41d8018a9a82ae3f1c4bd95d9b3e790296",
+      "notes": "Tampon cihaz belleğine göre, ilk oynatmada donanım codec listesi günlüğe; indirilenler rafı (0.10.12)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1011,
+      "versionCode": 1012,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.11",
-      "releaseDate": "2026-12-04",
-      "sizeBytes": 9090657,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.11/netmovies-tv-0.10.11.apk",
-      "sha256": "faeaddd0e9f8809aedde018490e879b071c1d087ede58de37bf673bb4962b25f",
-      "notes": "💾 Yerel sekmesi (indirilen filmler) + film hazır bildirimi",
+      "version": "0.10.12",
+      "releaseDate": "2026-12-08",
+      "sizeBytes": 9090653,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.12/netmovies-tv-0.10.12.apk",
+      "sha256": "0ac059f39ac2e4af65070e05785c4e41d8018a9a82ae3f1c4bd95d9b3e790296",
+      "notes": "Tampon cihaz belleğine göre, ilk oynatmada donanım codec listesi günlüğe; indirilenler rafı (0.10.12)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
