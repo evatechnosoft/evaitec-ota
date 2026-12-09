@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:44:31Z",
+  "updated": "2026-12-09T08:12:09Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1014,
+      "versionCode": 1015,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.14",
-      "releaseDate": "2026-12-08",
-      "sizeBytes": 9107037,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.14/netmovies-tv-0.10.14.apk",
-      "sha256": "b1add390b289a6f164a8022e8fac54fc67781b1e284a9465bcbe4c728705d907",
-      "notes": "0.10.14: Android 9da her oynatmada cokme duzeltildi (isHardwareAccelerated API 29 korumasi)",
+      "version": "0.10.15",
+      "releaseDate": "2026-12-09",
+      "sizeBytes": 9107041,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.15/netmovies-tv-0.10.15.apk",
+      "sha256": "33bec19ac9b1c01be2ccdde67dffe87852a577faf9f762b19c7640935643d3e5",
+      "notes": "4K cihaz hazırlığı: TV içi ambiyans yakalayıcı kaldırıldı (tunneling açık kalır), ses geçirme biçimleri günlüğe",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1014,
+      "versionCode": 1015,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.14",
-      "releaseDate": "2026-12-08",
-      "sizeBytes": 9107037,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.14/netmovies-tv-0.10.14.apk",
-      "sha256": "b1add390b289a6f164a8022e8fac54fc67781b1e284a9465bcbe4c728705d907",
-      "notes": "0.10.14: Android 9da her oynatmada cokme duzeltildi (isHardwareAccelerated API 29 korumasi)",
+      "version": "0.10.15",
+      "releaseDate": "2026-12-09",
+      "sizeBytes": 9107041,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.15/netmovies-tv-0.10.15.apk",
+      "sha256": "33bec19ac9b1c01be2ccdde67dffe87852a577faf9f762b19c7640935643d3e5",
+      "notes": "4K cihaz hazırlığı: TV içi ambiyans yakalayıcı kaldırıldı (tunneling açık kalır), ses geçirme biçimleri günlüğe",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
