@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:33:20Z",
+  "updated": "2026-12-09T12:52:58Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1018,
+      "versionCode": 1019,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.18",
+      "version": "0.10.19",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.18/netmovies-tv-0.10.18.apk",
-      "sha256": "eb522de1fb6349678bccf8a4dcdf614bf5dab19069a31aa40135c363d1ae11d8",
-      "notes": "0.10.18: YouTube ayrı üst sekmede (Yerel yanında); telefon kenar kumandası: kaydırma paneli kapatmıyor, tutamak 3 sn sonra silikleşip kenara giriyor",
+      "sizeBytes": 9172637,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.19/netmovies-tv-0.10.19.apk",
+      "sha256": "8073140d82bc6aacea6eeca112c13d7273a01d8df58621e6be090adb19c214cd",
+      "notes": "0.10.19: oynatıcı ⚙ → Ambiyans çerçevesi (sanal LED, ışık renklerini görüntüyle yan yana görmek için)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1018,
+      "versionCode": 1019,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.18",
+      "version": "0.10.19",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.18/netmovies-tv-0.10.18.apk",
-      "sha256": "eb522de1fb6349678bccf8a4dcdf614bf5dab19069a31aa40135c363d1ae11d8",
-      "notes": "0.10.18: YouTube ayrı üst sekmede (Yerel yanında); telefon kenar kumandası: kaydırma paneli kapatmıyor, tutamak 3 sn sonra silikleşip kenara giriyor",
+      "sizeBytes": 9172637,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.19/netmovies-tv-0.10.19.apk",
+      "sha256": "8073140d82bc6aacea6eeca112c13d7273a01d8df58621e6be090adb19c214cd",
+      "notes": "0.10.19: oynatıcı ⚙ → Ambiyans çerçevesi (sanal LED, ışık renklerini görüntüyle yan yana görmek için)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
