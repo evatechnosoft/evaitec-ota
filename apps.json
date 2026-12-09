@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:43:12Z",
+  "updated": "2026-12-09T20:41:54Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1023,
+      "versionCode": 1024,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.23",
+      "version": "0.10.24",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9189209,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.23/netmovies-tv-0.10.23.apk",
-      "sha256": "6cd28a957d3e8a386de36414554cde8f82c1637bf0e26fe983ddd4d4557e1211",
-      "notes": "Daha yüksek kaliteli kaynak gelince ilk 3 dakikada ona geçer",
+      "sizeBytes": 9172821,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.24/netmovies-tv-0.10.24.apk",
+      "sha256": "ce7cdde2c86cb9590051dfe8d2990c9b7440ea39e33dcb02571e5544e8573bf1",
+      "notes": "OTA yalnız ev sunucusundan (GitHub yolu kaldırıldı)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1023,
+      "versionCode": 1024,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.23",
+      "version": "0.10.24",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9189209,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.23/netmovies-tv-0.10.23.apk",
-      "sha256": "6cd28a957d3e8a386de36414554cde8f82c1637bf0e26fe983ddd4d4557e1211",
-      "notes": "Daha yüksek kaliteli kaynak gelince ilk 3 dakikada ona geçer",
+      "sizeBytes": 9172821,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.24/netmovies-tv-0.10.24.apk",
+      "sha256": "ce7cdde2c86cb9590051dfe8d2990c9b7440ea39e33dcb02571e5544e8573bf1",
+      "notes": "OTA yalnız ev sunucusundan (GitHub yolu kaldırıldı)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
