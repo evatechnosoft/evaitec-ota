@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:12:09Z",
+  "updated": "2026-12-09T10:04:30Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1015,
+      "versionCode": 1016,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.15",
+      "version": "0.10.16",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9107041,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.15/netmovies-tv-0.10.15.apk",
-      "sha256": "33bec19ac9b1c01be2ccdde67dffe87852a577faf9f762b19c7640935643d3e5",
-      "notes": "4K cihaz hazırlığı: TV içi ambiyans yakalayıcı kaldırıldı (tunneling açık kalır), ses geçirme biçimleri günlüğe",
+      "sizeBytes": 9107037,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.16/netmovies-tv-0.10.16.apk",
+      "sha256": "b491360418c407eaf74e26e7eebdb2b3fd1e045202f28824053cddfb1654046e",
+      "notes": "YouTube: Roast Düellosu listesi, bölüm küçük resimleri, benzer/sıradaki listesi; kısa YouTube klipleri oynar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1015,
+      "versionCode": 1016,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.15",
+      "version": "0.10.16",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9107041,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.15/netmovies-tv-0.10.15.apk",
-      "sha256": "33bec19ac9b1c01be2ccdde67dffe87852a577faf9f762b19c7640935643d3e5",
-      "notes": "4K cihaz hazırlığı: TV içi ambiyans yakalayıcı kaldırıldı (tunneling açık kalır), ses geçirme biçimleri günlüğe",
+      "sizeBytes": 9107037,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.16/netmovies-tv-0.10.16.apk",
+      "sha256": "b491360418c407eaf74e26e7eebdb2b3fd1e045202f28824053cddfb1654046e",
+      "notes": "YouTube: Roast Düellosu listesi, bölüm küçük resimleri, benzer/sıradaki listesi; kısa YouTube klipleri oynar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
