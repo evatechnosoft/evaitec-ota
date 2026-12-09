@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:43:04Z",
+  "updated": "2026-12-09T12:33:20Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1017,
+      "versionCode": 1018,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.17",
+      "version": "0.10.18",
       "releaseDate": "2026-12-09",
       "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.17/netmovies-tv-0.10.17.apk",
-      "sha256": "1da947416e28ec18eda81c0d6cfdf7dceb01b43326752ed8c0062339fb2398fe",
-      "notes": "0.10.17: YouTube kutucuk ızgara/liste, program sayfası, Sıradaki rafı (▼); telefonda kenar kumandası (Ayarlar → Kenar kumandası)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.18/netmovies-tv-0.10.18.apk",
+      "sha256": "eb522de1fb6349678bccf8a4dcdf614bf5dab19069a31aa40135c363d1ae11d8",
+      "notes": "0.10.18: YouTube ayrı üst sekmede (Yerel yanında); telefon kenar kumandası: kaydırma paneli kapatmıyor, tutamak 3 sn sonra silikleşip kenara giriyor",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1017,
+      "versionCode": 1018,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.17",
+      "version": "0.10.18",
       "releaseDate": "2026-12-09",
       "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.17/netmovies-tv-0.10.17.apk",
-      "sha256": "1da947416e28ec18eda81c0d6cfdf7dceb01b43326752ed8c0062339fb2398fe",
-      "notes": "0.10.17: YouTube kutucuk ızgara/liste, program sayfası, Sıradaki rafı (▼); telefonda kenar kumandası (Ayarlar → Kenar kumandası)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.18/netmovies-tv-0.10.18.apk",
+      "sha256": "eb522de1fb6349678bccf8a4dcdf614bf5dab19069a31aa40135c363d1ae11d8",
+      "notes": "0.10.18: YouTube ayrı üst sekmede (Yerel yanında); telefon kenar kumandası: kaydırma paneli kapatmıyor, tutamak 3 sn sonra silikleşip kenara giriyor",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
