@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:31:25Z",
+  "updated": "2026-12-09T17:55:08Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1020,
+      "versionCode": 1021,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.20",
+      "version": "0.10.21",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.20/netmovies-tv-0.10.20.apk",
-      "sha256": "ab6db30733b9632a31137f6e7e69ef049776f8457c127d69473ed83b7b2fa385",
-      "notes": "0.10.20: altyazı ekranın altında (sinemaskop filmde ortaya kaymıyor)",
+      "sizeBytes": 9172825,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.21/netmovies-tv-0.10.21.apk",
+      "sha256": "405c30a92c631681da3ad74d531c39a2b49543bada7bc605e11e4000281662a4",
+      "notes": "Dışarıdan video dosyası NetMovies ile açılır (Dolby geçişi)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1020,
+      "versionCode": 1021,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.20",
+      "version": "0.10.21",
       "releaseDate": "2026-12-09",
-      "sizeBytes": 9172641,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.20/netmovies-tv-0.10.20.apk",
-      "sha256": "ab6db30733b9632a31137f6e7e69ef049776f8457c127d69473ed83b7b2fa385",
-      "notes": "0.10.20: altyazı ekranın altında (sinemaskop filmde ortaya kaymıyor)",
+      "sizeBytes": 9172825,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.21/netmovies-tv-0.10.21.apk",
+      "sha256": "405c30a92c631681da3ad74d531c39a2b49543bada7bc605e11e4000281662a4",
+      "notes": "Dışarıdan video dosyası NetMovies ile açılır (Dolby geçişi)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
