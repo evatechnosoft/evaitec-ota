@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:55:08Z",
+  "updated": "2026-12-09T19:22:58Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1021,
+      "versionCode": 1022,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.21",
+      "version": "0.10.22",
       "releaseDate": "2026-12-09",
       "sizeBytes": 9172825,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.21/netmovies-tv-0.10.21.apk",
-      "sha256": "405c30a92c631681da3ad74d531c39a2b49543bada7bc605e11e4000281662a4",
-      "notes": "Dışarıdan video dosyası NetMovies ile açılır (Dolby geçişi)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.22/netmovies-tv-0.10.22.apk",
+      "sha256": "f9125cef4b95962a66ef4ae9725851a2c24922fd9d8dcc02fdb611dd02190b1f",
+      "notes": "Ambiyans çerçevesi bayat/masaüstü karesini çizmez",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1021,
+      "versionCode": 1022,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.21",
+      "version": "0.10.22",
       "releaseDate": "2026-12-09",
       "sizeBytes": 9172825,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.21/netmovies-tv-0.10.21.apk",
-      "sha256": "405c30a92c631681da3ad74d531c39a2b49543bada7bc605e11e4000281662a4",
-      "notes": "Dışarıdan video dosyası NetMovies ile açılır (Dolby geçişi)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.22/netmovies-tv-0.10.22.apk",
+      "sha256": "f9125cef4b95962a66ef4ae9725851a2c24922fd9d8dcc02fdb611dd02190b1f",
+      "notes": "Ambiyans çerçevesi bayat/masaüstü karesini çizmez",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
