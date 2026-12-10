@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:36:09Z",
+  "updated": "2026-12-10T18:45:57Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1028,
+      "versionCode": 1029,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.28",
+      "version": "0.10.29",
       "releaseDate": "2026-12-10",
-      "sizeBytes": 9190335,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.28/netmovies-tv-0.10.28.apk",
-      "sha256": "5ce9d7d9b3a1be9a84209b30de5425bcbb1ede8210010290032ce2f68aa767ba",
-      "notes": "0.10.28: YouTube izlendi ilerlemesi, SponsorBlock/bolumler, YouTube-ozel kalici hiz, karisik cal",
+      "sizeBytes": 9206719,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.29/netmovies-tv-0.10.29.apk",
+      "sha256": "9bc9419f28eeb0aad5dd8cb8149c29a5f2c0963a503fcaf8b4c64e31a948559f",
+      "notes": "YouTube bolum listesi oynatici panelinde",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1028,
+      "versionCode": 1029,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.28",
+      "version": "0.10.29",
       "releaseDate": "2026-12-10",
-      "sizeBytes": 9190335,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.28/netmovies-tv-0.10.28.apk",
-      "sha256": "5ce9d7d9b3a1be9a84209b30de5425bcbb1ede8210010290032ce2f68aa767ba",
-      "notes": "0.10.28: YouTube izlendi ilerlemesi, SponsorBlock/bolumler, YouTube-ozel kalici hiz, karisik cal",
+      "sizeBytes": 9206719,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.29/netmovies-tv-0.10.29.apk",
+      "sha256": "9bc9419f28eeb0aad5dd8cb8149c29a5f2c0963a503fcaf8b4c64e31a948559f",
+      "notes": "YouTube bolum listesi oynatici panelinde",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
