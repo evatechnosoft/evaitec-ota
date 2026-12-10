@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:05:52Z",
+  "updated": "2026-12-10T20:17:42Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1031,
+      "versionCode": 1032,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.31",
+      "version": "0.10.32",
       "releaseDate": "2026-12-10",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.31/netmovies-tv-0.10.31.apk",
-      "sha256": "b2b48847d2816b502e877d38115fecbfedf1ede7a70216afd423f09f55d41fd0",
-      "notes": "Süre çubuğu açıkken sol/sağ 30 sn, kapalıyken 10 sn",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.32/netmovies-tv-0.10.32.apk",
+      "sha256": "375163e780ee40ee8c0195b8c26df644e2d36b502341566155f1b460e8638b46",
+      "notes": "Bölüm listesi açılınca oynayan bölüm başka kaynaktan yeniden yüklenmiyor",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1031,
+      "versionCode": 1032,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.31",
+      "version": "0.10.32",
       "releaseDate": "2026-12-10",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.31/netmovies-tv-0.10.31.apk",
-      "sha256": "b2b48847d2816b502e877d38115fecbfedf1ede7a70216afd423f09f55d41fd0",
-      "notes": "Süre çubuğu açıkken sol/sağ 30 sn, kapalıyken 10 sn",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.32/netmovies-tv-0.10.32.apk",
+      "sha256": "375163e780ee40ee8c0195b8c26df644e2d36b502341566155f1b460e8638b46",
+      "notes": "Bölüm listesi açılınca oynayan bölüm başka kaynaktan yeniden yüklenmiyor",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
