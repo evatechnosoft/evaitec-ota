@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:49:52Z",
+  "updated": "2026-12-10T18:36:09Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1027,
+      "versionCode": 1028,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.27",
+      "version": "0.10.28",
       "releaseDate": "2026-12-10",
-      "sizeBytes": 9173951,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.27/netmovies-tv-0.10.27.apk",
-      "sha256": "d5498f9ae5e36ef470f0c7caca1d377ab1a03a504b2caa0b86b2dda3ac8f825f",
-      "notes": "0.10.27: Mute basılı tut → güç menüsü",
+      "sizeBytes": 9190335,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.28/netmovies-tv-0.10.28.apk",
+      "sha256": "5ce9d7d9b3a1be9a84209b30de5425bcbb1ede8210010290032ce2f68aa767ba",
+      "notes": "0.10.28: YouTube izlendi ilerlemesi, SponsorBlock/bolumler, YouTube-ozel kalici hiz, karisik cal",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1027,
+      "versionCode": 1028,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.27",
+      "version": "0.10.28",
       "releaseDate": "2026-12-10",
-      "sizeBytes": 9173951,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.27/netmovies-tv-0.10.27.apk",
-      "sha256": "d5498f9ae5e36ef470f0c7caca1d377ab1a03a504b2caa0b86b2dda3ac8f825f",
-      "notes": "0.10.27: Mute basılı tut → güç menüsü",
+      "sizeBytes": 9190335,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.28/netmovies-tv-0.10.28.apk",
+      "sha256": "5ce9d7d9b3a1be9a84209b30de5425bcbb1ede8210010290032ce2f68aa767ba",
+      "notes": "0.10.28: YouTube izlendi ilerlemesi, SponsorBlock/bolumler, YouTube-ozel kalici hiz, karisik cal",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
