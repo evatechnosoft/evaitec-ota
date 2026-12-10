@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:45:57Z",
+  "updated": "2026-12-10T19:57:24Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1029,
+      "versionCode": 1030,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.29",
+      "version": "0.10.30",
       "releaseDate": "2026-12-10",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.29/netmovies-tv-0.10.29.apk",
-      "sha256": "9bc9419f28eeb0aad5dd8cb8149c29a5f2c0963a503fcaf8b4c64e31a948559f",
-      "notes": "YouTube bolum listesi oynatici panelinde",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.30/netmovies-tv-0.10.30.apk",
+      "sha256": "4d36b8f4a6adc4e8f451de781ac459f39cc2c7b677e3107a992cccae76714fef",
+      "notes": "Samsung kumanda: kanal yukarı/aşağı = sonraki/önceki bölüm",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1029,
+      "versionCode": 1030,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.29",
+      "version": "0.10.30",
       "releaseDate": "2026-12-10",
       "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.29/netmovies-tv-0.10.29.apk",
-      "sha256": "9bc9419f28eeb0aad5dd8cb8149c29a5f2c0963a503fcaf8b4c64e31a948559f",
-      "notes": "YouTube bolum listesi oynatici panelinde",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.30/netmovies-tv-0.10.30.apk",
+      "sha256": "4d36b8f4a6adc4e8f451de781ac459f39cc2c7b677e3107a992cccae76714fef",
+      "notes": "Samsung kumanda: kanal yukarı/aşağı = sonraki/önceki bölüm",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
