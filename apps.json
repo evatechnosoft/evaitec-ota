@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:46:56Z",
+  "updated": "2026-12-11T16:49:38Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1034,
+      "versionCode": 1035,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.34",
+      "version": "0.10.35",
       "releaseDate": "2026-12-11",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.34/netmovies-tv-0.10.34.apk",
-      "sha256": "082c0286ae318fa65eaf085560714fad02869e1464b2b7bf88ae3f2956cf8aa2",
-      "notes": "Kanal tuşu: kısa 1 dk, çift 5 dk sarma; kanal ortası bölüm listesi",
+      "sizeBytes": 9206723,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.35/netmovies-tv-0.10.35.apk",
+      "sha256": "607ba000dfd700aed146fb327b7f57de65d0925c1e2b92c3149d4982cbb28abc",
+      "notes": "Geniş filmlerde üst/alt bant yok: görüntü ekranı doldurur (ayarlardan kapatılabilir)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1034,
+      "versionCode": 1035,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.34",
+      "version": "0.10.35",
       "releaseDate": "2026-12-11",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.34/netmovies-tv-0.10.34.apk",
-      "sha256": "082c0286ae318fa65eaf085560714fad02869e1464b2b7bf88ae3f2956cf8aa2",
-      "notes": "Kanal tuşu: kısa 1 dk, çift 5 dk sarma; kanal ortası bölüm listesi",
+      "sizeBytes": 9206723,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.35/netmovies-tv-0.10.35.apk",
+      "sha256": "607ba000dfd700aed146fb327b7f57de65d0925c1e2b92c3149d4982cbb28abc",
+      "notes": "Geniş filmlerde üst/alt bant yok: görüntü ekranı doldurur (ayarlardan kapatılabilir)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
