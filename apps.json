@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:57:06Z",
+  "updated": "2026-12-11T17:02:57Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1036,
+      "versionCode": 1037,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.36",
+      "version": "0.10.37",
       "releaseDate": "2026-12-11",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.36/netmovies-tv-0.10.36.apk",
-      "sha256": "22faffebf22cb7ef390d7b0c2dad1136a44a5e5d9ea219249c8dff87d709e54b",
-      "notes": "Görüntü: tamamı / bantsız / yakınlaştır / esnet",
+      "sizeBytes": 9206795,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.37/netmovies-tv-0.10.37.apk",
+      "sha256": "8a5f939907630e8822607e4ef9eaf626fb8333f3154d6842f281fa731916a694",
+      "notes": "D-pad hızlı menü (123 kısa)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1036,
+      "versionCode": 1037,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.36",
+      "version": "0.10.37",
       "releaseDate": "2026-12-11",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.36/netmovies-tv-0.10.36.apk",
-      "sha256": "22faffebf22cb7ef390d7b0c2dad1136a44a5e5d9ea219249c8dff87d709e54b",
-      "notes": "Görüntü: tamamı / bantsız / yakınlaştır / esnet",
+      "sizeBytes": 9206795,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.37/netmovies-tv-0.10.37.apk",
+      "sha256": "8a5f939907630e8822607e4ef9eaf626fb8333f3154d6842f281fa731916a694",
+      "notes": "D-pad hızlı menü (123 kısa)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
