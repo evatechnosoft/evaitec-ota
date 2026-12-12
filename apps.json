@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:46:53Z",
+  "updated": "2026-12-12T19:51:24Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1049,
+      "versionCode": 1050,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.49",
+      "version": "0.10.50",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.49/netmovies-tv-0.10.49.apk",
-      "sha256": "3cf4d63acd94be67d4c54cd99067aa59d25d9b2ee6d4f63d10b839fa8af68e12",
-      "notes": "Bantsız: üst ve alt bant yakınlaştırmayla kalkar",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.50/netmovies-tv-0.10.50.apk",
+      "sha256": "10a15a0c3bc923e81a41e20cc7540e184c16b17762d53ae2658741fcee37813d",
+      "notes": "Bantsız: boyut aynı, üst bant yukarı kayarak kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1049,
+      "versionCode": 1050,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.49",
+      "version": "0.10.50",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.49/netmovies-tv-0.10.49.apk",
-      "sha256": "3cf4d63acd94be67d4c54cd99067aa59d25d9b2ee6d4f63d10b839fa8af68e12",
-      "notes": "Bantsız: üst ve alt bant yakınlaştırmayla kalkar",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.50/netmovies-tv-0.10.50.apk",
+      "sha256": "10a15a0c3bc923e81a41e20cc7540e184c16b17762d53ae2658741fcee37813d",
+      "notes": "Bantsız: boyut aynı, üst bant yukarı kayarak kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
