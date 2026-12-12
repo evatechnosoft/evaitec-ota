@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:46:00Z",
+  "updated": "2026-12-12T18:10:53Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1047,
+      "versionCode": 1048,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.47",
+      "version": "0.10.48",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.47/netmovies-tv-0.10.47.apk",
-      "sha256": "253b2c71dcae03f628bf2158812625c93aa846e8259ca32008dd7178a08020a3",
-      "notes": "Ambiyans: bantsız/yakınlaştır kipinde ışık ekranda görünen kısımdan",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.48/netmovies-tv-0.10.48.apk",
+      "sha256": "d67b692d131059e8a7744d4a2ea0e5b9ff45ae1eec30be279cf41aa78deb9340",
+      "notes": "Bantsız: üst bant ekran dışına kaydırılır, alt bant kalır",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1047,
+      "versionCode": 1048,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.47",
+      "version": "0.10.48",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.47/netmovies-tv-0.10.47.apk",
-      "sha256": "253b2c71dcae03f628bf2158812625c93aa846e8259ca32008dd7178a08020a3",
-      "notes": "Ambiyans: bantsız/yakınlaştır kipinde ışık ekranda görünen kısımdan",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.48/netmovies-tv-0.10.48.apk",
+      "sha256": "d67b692d131059e8a7744d4a2ea0e5b9ff45ae1eec30be279cf41aa78deb9340",
+      "notes": "Bantsız: üst bant ekran dışına kaydırılır, alt bant kalır",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
