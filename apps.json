@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:17:19Z",
+  "updated": "2026-12-12T14:32:31Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1045,
+      "versionCode": 1046,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.45",
+      "version": "0.10.46",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.45/netmovies-tv-0.10.45.apk",
-      "sha256": "ed02cabd72f87ffe4ff6cd50638473eacbaa8ca9176ed20d5cdaa1477a029a0d",
-      "notes": "Akordeon ayar paneli, GERI paneli kapatir, sezon duzeltmesi",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.46/netmovies-tv-0.10.46.apk",
+      "sha256": "37643ea1985ed8efd47ffe48ed5be139f283adf15ffad02505b7a59e87bba3c0",
+      "notes": "Açılış paneli tüm sezonları gösterir (MobLand S2); panel daha dar, yazılar küçük, uzun bölüm adı kayar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1045,
+      "versionCode": 1046,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.45",
+      "version": "0.10.46",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.45/netmovies-tv-0.10.45.apk",
-      "sha256": "ed02cabd72f87ffe4ff6cd50638473eacbaa8ca9176ed20d5cdaa1477a029a0d",
-      "notes": "Akordeon ayar paneli, GERI paneli kapatir, sezon duzeltmesi",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.46/netmovies-tv-0.10.46.apk",
+      "sha256": "37643ea1985ed8efd47ffe48ed5be139f283adf15ffad02505b7a59e87bba3c0",
+      "notes": "Açılış paneli tüm sezonları gösterir (MobLand S2); panel daha dar, yazılar küçük, uzun bölüm adı kayar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
