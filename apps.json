@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:59:56Z",
+  "updated": "2026-12-12T20:46:10Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1051,
+      "versionCode": 1052,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.51",
+      "version": "0.10.52",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.51/netmovies-tv-0.10.51.apk",
-      "sha256": "4946351f4e5c81189c034feaf7f7cdda7c151d05ee872c7e8c675f663ce70034",
-      "notes": "Bantsız kaydırma gerçekten çalışır (tunneling)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.52/netmovies-tv-0.10.52.apk",
+      "sha256": "f4fb094f72583085b15c712f0d2945d6a8873103f7ea301d73feeadcde0cc71b",
+      "notes": "Bantsız: video yüzeyi kayar, üst bant kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1051,
+      "versionCode": 1052,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.51",
+      "version": "0.10.52",
       "releaseDate": "2026-12-12",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.51/netmovies-tv-0.10.51.apk",
-      "sha256": "4946351f4e5c81189c034feaf7f7cdda7c151d05ee872c7e8c675f663ce70034",
-      "notes": "Bantsız kaydırma gerçekten çalışır (tunneling)",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.52/netmovies-tv-0.10.52.apk",
+      "sha256": "f4fb094f72583085b15c712f0d2945d6a8873103f7ea301d73feeadcde0cc71b",
+      "notes": "Bantsız: video yüzeyi kayar, üst bant kalkar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
