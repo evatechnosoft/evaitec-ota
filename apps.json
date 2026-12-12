@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:34:23Z",
+  "updated": "2026-12-12T14:17:19Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1044,
+      "versionCode": 1045,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.44",
+      "version": "0.10.45",
       "releaseDate": "2026-12-12",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
-      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
-      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.45/netmovies-tv-0.10.45.apk",
+      "sha256": "ed02cabd72f87ffe4ff6cd50638473eacbaa8ca9176ed20d5cdaa1477a029a0d",
+      "notes": "Akordeon ayar paneli, GERI paneli kapatir, sezon duzeltmesi",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1044,
+      "versionCode": 1045,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.44",
+      "version": "0.10.45",
       "releaseDate": "2026-12-12",
-      "sizeBytes": 9206719,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.44/netmovies-tv-0.10.44.apk",
-      "sha256": "4e9570474aecc3cb0c421ba4023b4b299db60546711b3f51f63d26f4840cebad",
-      "notes": "Panel sekmesiz, sag ustte cark; arka planda oynat-duraklat tusu NetMoviesi acmiyor; dusuk cozunurluklu HDR kaynagi sona alinir",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.45/netmovies-tv-0.10.45.apk",
+      "sha256": "ed02cabd72f87ffe4ff6cd50638473eacbaa8ca9176ed20d5cdaa1477a029a0d",
+      "notes": "Akordeon ayar paneli, GERI paneli kapatir, sezon duzeltmesi",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
