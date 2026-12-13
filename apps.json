@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:47:56Z",
+  "updated": "2026-12-13T15:54:06Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1057,
+      "versionCode": 1058,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.57",
+      "version": "0.10.58",
       "releaseDate": "2026-12-13",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.57/netmovies-tv-0.10.57.apk",
-      "sha256": "f0af9280e4a16322cb3b0fd2c546f16e8dd21f944fa4bd12b59c5069e631da83",
-      "notes": "Yakınlaştır ve Bantsız gömülü bantı ekrandan atar",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.58/netmovies-tv-0.10.58.apk",
+      "sha256": "e29c70059f1ef55a80c53fa4c58ac60572caeb6b4ccb6dae90939e2224852d1e",
+      "notes": "Bantsız/Yakınlaştır zoom TCL düzeltmesi",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1057,
+      "versionCode": 1058,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.57",
+      "version": "0.10.58",
       "releaseDate": "2026-12-13",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.57/netmovies-tv-0.10.57.apk",
-      "sha256": "f0af9280e4a16322cb3b0fd2c546f16e8dd21f944fa4bd12b59c5069e631da83",
-      "notes": "Yakınlaştır ve Bantsız gömülü bantı ekrandan atar",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.58/netmovies-tv-0.10.58.apk",
+      "sha256": "e29c70059f1ef55a80c53fa4c58ac60572caeb6b4ccb6dae90939e2224852d1e",
+      "notes": "Bantsız/Yakınlaştır zoom TCL düzeltmesi",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
