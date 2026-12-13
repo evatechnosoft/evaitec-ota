@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:30:26Z",
+  "updated": "2026-12-13T11:46:49Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1055,
+      "versionCode": 1056,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.55",
+      "version": "0.10.56",
       "releaseDate": "2026-12-13",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.55/netmovies-tv-0.10.55.apk",
-      "sha256": "fb47f897c42538478b3f5af994f6d8376bdf05af31f1efd4eb39e40e81978c55",
-      "notes": "CH tuşu film ayarlarını açar; Bantsız görüntüye dokunmaz",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.56/netmovies-tv-0.10.56.apk",
+      "sha256": "74283bf7060144ea770de01650ae6e362df52122cf4b03a1eb65910ed668d397",
+      "notes": "Bantsız: görüntü ekrandan büyük yerleşir, bantlar kalkar, oran korunur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1055,
+      "versionCode": 1056,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.55",
+      "version": "0.10.56",
       "releaseDate": "2026-12-13",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.55/netmovies-tv-0.10.55.apk",
-      "sha256": "fb47f897c42538478b3f5af994f6d8376bdf05af31f1efd4eb39e40e81978c55",
-      "notes": "CH tuşu film ayarlarını açar; Bantsız görüntüye dokunmaz",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.56/netmovies-tv-0.10.56.apk",
+      "sha256": "74283bf7060144ea770de01650ae6e362df52122cf4b03a1eb65910ed668d397",
+      "notes": "Bantsız: görüntü ekrandan büyük yerleşir, bantlar kalkar, oran korunur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
