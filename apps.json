@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:29:54Z",
+  "updated": "2026-12-14T09:30:04Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1061,
+      "versionCode": 1062,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.61",
+      "version": "0.10.62",
       "releaseDate": "2026-12-14",
-      "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.61/netmovies-tv-0.10.61.apk",
-      "sha256": "57b4143d6152052e40e19b70fb3043e56a18a0a1400b29e66e2dce90c0551700",
-      "notes": "Ekran yakalayıcı ayrı uygulamaya taşındı; NetMovies ekran kaydı izni istemez",
+      "sizeBytes": 9086457,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.62/netmovies-phone-0.10.62.apk",
+      "sha256": "8637d000d0a040f0e929d7daf988243056eb35d4d34684cabb86e4b11032a0c5",
+      "notes": "Telefon APK erişilebilirlik servisi içermiyor (banka/alışveriş uygulamaları engellemesin)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
