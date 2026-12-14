@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:41:16Z",
+  "updated": "2026-12-14T08:49:42Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1059,
+      "versionCode": 1060,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.59",
+      "version": "0.10.60",
       "releaseDate": "2026-12-14",
       "sizeBytes": 9272383,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.59/netmovies-tv-0.10.59.apk",
-      "sha256": "48be108060c66ac92ca998d8495fe883c6fd888ac3b2ad20b4831c9378b18cd6",
-      "notes": "Ekran yakalayici (MediaProjection) ambiyans icin; 0.10.59",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.60/netmovies-tv-0.10.60.apk",
+      "sha256": "6444174890599f8c73ee2f8911ac8578cd904acd00739152ce24aab39e4bef92",
+      "notes": "Ambiyans yakalayıcı teşhis günlüğü",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1059,
+      "versionCode": 1060,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.59",
+      "version": "0.10.60",
       "releaseDate": "2026-12-14",
       "sizeBytes": 9272383,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.59/netmovies-tv-0.10.59.apk",
-      "sha256": "48be108060c66ac92ca998d8495fe883c6fd888ac3b2ad20b4831c9378b18cd6",
-      "notes": "Ekran yakalayici (MediaProjection) ambiyans icin; 0.10.59",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.60/netmovies-tv-0.10.60.apk",
+      "sha256": "6444174890599f8c73ee2f8911ac8578cd904acd00739152ce24aab39e4bef92",
+      "notes": "Ambiyans yakalayıcı teşhis günlüğü",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
