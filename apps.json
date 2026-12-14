@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:15:40Z",
+  "updated": "2026-12-14T14:15:50Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1062,
+      "versionCode": 1063,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.62",
+      "version": "0.10.63",
       "releaseDate": "2026-12-14",
-      "sizeBytes": 9086457,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.62/netmovies-phone-0.10.62.apk",
-      "sha256": "8637d000d0a040f0e929d7daf988243056eb35d4d34684cabb86e4b11032a0c5",
-      "notes": "Telefon APK erişilebilirlik servisi içermiyor (banka/alışveriş uygulamaları engellemesin)",
+      "sizeBytes": 9086461,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.63/netmovies-phone-0.10.63.apk",
+      "sha256": "8455a4811734b3c5c345c97c6db0c17f65313b5079b638fe7842e9397be17668",
+      "notes": "0.10.63: ambiyans ışığı TV ile aynı kaynağı açar",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
