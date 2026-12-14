@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:49:42Z",
+  "updated": "2026-12-14T09:05:34Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1060,
+      "versionCode": 1061,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.60",
+      "version": "0.10.61",
       "releaseDate": "2026-12-14",
-      "sizeBytes": 9272383,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.60/netmovies-tv-0.10.60.apk",
-      "sha256": "6444174890599f8c73ee2f8911ac8578cd904acd00739152ce24aab39e4bef92",
-      "notes": "Ambiyans yakalayıcı teşhis günlüğü",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.61/netmovies-tv-0.10.61.apk",
+      "sha256": "57b4143d6152052e40e19b70fb3043e56a18a0a1400b29e66e2dce90c0551700",
+      "notes": "Ekran yakalayıcı ayrı uygulamaya taşındı; NetMovies ekran kaydı izni istemez",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1060,
+      "versionCode": 1061,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.60",
+      "version": "0.10.61",
       "releaseDate": "2026-12-14",
-      "sizeBytes": 9272383,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.60/netmovies-tv-0.10.60.apk",
-      "sha256": "6444174890599f8c73ee2f8911ac8578cd904acd00739152ce24aab39e4bef92",
-      "notes": "Ambiyans yakalayıcı teşhis günlüğü",
+      "sizeBytes": 9272255,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.61/netmovies-tv-0.10.61.apk",
+      "sha256": "57b4143d6152052e40e19b70fb3043e56a18a0a1400b29e66e2dce90c0551700",
+      "notes": "Ekran yakalayıcı ayrı uygulamaya taşındı; NetMovies ekran kaydı izni istemez",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
