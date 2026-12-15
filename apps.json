@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:12:29Z",
+  "updated": "2026-12-15T17:13:28Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1064,
+      "versionCode": 1065,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.64",
+      "version": "0.10.65",
       "releaseDate": "2026-12-15",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.64/netmovies-tv-0.10.64.apk",
-      "sha256": "b2c0549c1f2551f056b9b1ae96b5eebf3efdbbe2fac794612f7d8851667c5be4",
-      "notes": "Oynatma tamponu 96 MB ile sınırlı: TCL belleği dolup geri tuşunda donuyordu",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.65/netmovies-tv-0.10.65.apk",
+      "sha256": "c1c193ef8293081e465598c7dadba258a0b1d94cc75f5f569f7008d6de27993c",
+      "notes": "Oynatıcı paneli çarkta açılır, AŞAĞI bölüm listesine iner",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
