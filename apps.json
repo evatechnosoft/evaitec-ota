@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:56:10Z",
+  "updated": "2026-12-15T19:56:20Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1066,
+      "versionCode": 1067,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.66",
+      "version": "0.10.67",
       "releaseDate": "2026-12-15",
-      "sizeBytes": 9086457,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.66/netmovies-phone-0.10.66.apk",
-      "sha256": "551fde9b51c69faaa4a1914af9802a6c4df1925f295a8b02901c894e92d05ec0",
-      "notes": "NetMovies ana ekran olabilir (Google TV yerine)",
+      "sizeBytes": 9086461,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.67/netmovies-phone-0.10.67.apk",
+      "sha256": "694d726c00fbca7f2979105c15cfcea581e44cbe2dedbfb2e32b9f976b4125c7",
+      "notes": "YouTube kanalları en yeni üstte",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
