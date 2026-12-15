@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:13:28Z",
+  "updated": "2026-12-15T17:13:37Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -150,18 +150,18 @@
     {
       "id": "netmovies-phone",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1064,
+      "versionCode": 1065,
       "name": "NetMovies",
       "tagline": "Televizyonu telefondan sür: ara, seç, TV'de başlat.",
       "platform": "phone",
       "icon": "assets/netmovies-phone.svg",
       "screenshots": [],
-      "version": "0.10.64",
+      "version": "0.10.65",
       "releaseDate": "2026-12-15",
       "sizeBytes": 9086457,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.64/netmovies-phone-0.10.64.apk",
-      "sha256": "c4d87b08a5e9f21a44cb8b709fc2fd819d33d04715b969101a4fac6d726100b5",
-      "notes": "Oynatma tamponu 96 MB ile sınırlı: TCL belleği dolup geri tuşunda donuyordu",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-phone-v0.10.65/netmovies-phone-0.10.65.apk",
+      "sha256": "7a051d60a12a71bbb831a9cac8f785251c3fce2d581ce058f0da51eb5f7b273e",
+      "notes": "Oynatıcı paneli çarkta açılır, AŞAĞI bölüm listesine iner",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-phone.apk"
       ]
