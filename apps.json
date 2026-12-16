@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:56:20Z",
+  "updated": "2026-12-16T06:51:14Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1067,
+      "versionCode": 1068,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.67",
-      "releaseDate": "2026-12-15",
+      "version": "0.10.68",
+      "releaseDate": "2026-12-16",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.67/netmovies-tv-0.10.67.apk",
-      "sha256": "4db8cf4a8109bdc948aa0b740a79493623684cf79d70060ebdbe6b5e2e2521fc",
-      "notes": "YouTube kanalları en yeni üstte",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.68/netmovies-tv-0.10.68.apk",
+      "sha256": "fc7b6b01f217e3d36a1a79c35d491411ba5910316d5453e6f59441204ccb4ce2",
+      "notes": "Basılı tutarken araya tek basış girmiyor",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
