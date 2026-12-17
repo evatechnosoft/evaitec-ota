@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:34:05Z",
+  "updated": "2026-12-17T10:30:05Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1072,
+      "versionCode": 1073,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.72",
+      "version": "0.10.73",
       "releaseDate": "2026-12-17",
       "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.72/netmovies-tv-0.10.72.apk",
-      "sha256": "b06521cf690f9dd2351ab6ad72e113a15bb2e16f80ba6f13c0de54e73822bd9e",
-      "notes": "Devam Et: bitmiş bölümde sıradaki bölüm açılır",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.73/netmovies-tv-0.10.73.apk",
+      "sha256": "c58e63d07d3158ac6526e12dcf91a72c4b1746e9cbc0356c56c5073942af0d83",
+      "notes": "YouTube müzik videosunda ambiyans doğru videoyu okur",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
