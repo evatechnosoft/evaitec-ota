@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:21:48Z",
+  "updated": "2026-12-20T11:54:50Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1078,
+      "versionCode": 1079,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.78",
-      "releaseDate": "2026-12-19",
-      "sizeBytes": 9272255,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.78/netmovies-tv-0.10.78.apk",
-      "sha256": "6eb8e80a86029809aaf718f3bbd678d5f94a77aab9d0193ec009f3fff9ca05c5",
-      "notes": "Dublaj bulunursa ilk 3 dk içinde dublaja geçer",
+      "version": "0.10.79",
+      "releaseDate": "2026-12-20",
+      "sizeBytes": 9288639,
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.79/netmovies-tv-0.10.79.apk",
+      "sha256": "3473cd818f4659217505b4b83f3dedb613ec461b458caf92f005cf1b19081a7c",
+      "notes": "YouTube kartında OK basılı tut: favori / takip / izlenecek menüsü",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
