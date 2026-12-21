@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:54:59Z",
+  "updated": "2026-12-21T16:38:57Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1079,
+      "versionCode": 1080,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.79",
-      "releaseDate": "2026-12-20",
+      "version": "0.10.80",
+      "releaseDate": "2026-12-21",
       "sizeBytes": 9288639,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.79/netmovies-tv-0.10.79.apk",
-      "sha256": "3473cd818f4659217505b4b83f3dedb613ec461b458caf92f005cf1b19081a7c",
-      "notes": "YouTube kartında OK basılı tut: favori / takip / izlenecek menüsü",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.80/netmovies-tv-0.10.80.apk",
+      "sha256": "196de62c7053df05e6a23f344278a9f685d3685b30362cc19e7e7c28b1945ae3",
+      "notes": "Türkçe seste altyazı artık açılmaz (çoklu ses kaynakları)",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
