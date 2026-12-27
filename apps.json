@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:17:28Z",
+  "updated": "2026-12-27T18:29:38Z",
   "apps": [
     {
       "id": "evaitec-ota-tv",
@@ -169,18 +169,18 @@
     {
       "id": "netmovies-tv",
       "packageName": "com.evaitec.netmovies.tv",
-      "versionCode": 1087,
+      "versionCode": 1088,
       "name": "NetMovies",
       "tagline": "Ev ağındaki NetMovies sunucusunu televizyonda izleyin.",
       "platform": "tv",
       "icon": "assets/netmovies-tv.svg",
       "screenshots": [],
-      "version": "0.10.87",
+      "version": "0.10.88",
       "releaseDate": "2026-12-27",
       "sizeBytes": 9239487,
-      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.87/netmovies-tv-0.10.87.apk",
-      "sha256": "1a23809947eff40a2532b734dbe60e364b8001822931f39d9def7e510d210898",
-      "notes": "Ayarlar: Ses düzeyi %100/%50 karosu",
+      "downloadUrl": "https://github.com/evatechnosoft/evaglass-releases/releases/download/netmovies-tv-v0.10.88/netmovies-tv-0.10.88.apk",
+      "sha256": "ca0acf1b6bb2c0dc316309d98d8aeca98946eb20c215b8ac88bff683c23e1ff5",
+      "notes": "Ses düzeyi her açılışta %25; 25/50/100",
       "mirrors": [
         "http://192.168.0.186:8099/netmovies-tv.apk"
       ]
